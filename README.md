@@ -66,19 +66,18 @@ Click any preview to open the mobile presentation.
   <a href="output/ppt_completed_mobile.pdf">
     <img src="output/ppt_completed_images/slide-19.jpg" alt="Slide 19 preview" width="100%">
   </a>
-<iframe
-  src="output/ppt_completed_mobile.pdf#page=20&view=FitH"
-  width="100%"
-  height="900px"
-  style="border: none;">
-</iframe>
 
-<iframe
-  src="output/ppt_completed_mobile.pdf#page=21&view=FitH"
-  width="100%"
-  height="900px"
-  style="border: none;">
-</iframe>
+<a href="output/ppt_completed_mobile.pdf#page=20">
+  <iframe src="output/ppt_completed_mobile.pdf#page=20&view=FitH"
+          width="100%" height="900px"
+          style="border:none;"></iframe>
+</a>
+
+<a href="output/ppt_completed_mobile.pdf#page=21">
+  <iframe src="output/ppt_completed_mobile.pdf#page=21&view=FitH"
+          width="100%" height="900px"
+          style="border:none;"></iframe>
+</a>
   <a href="output/ppt_completed_mobile.pdf">
     <img src="output/ppt_completed_images/slide-22.jpg" alt="Slide 22 preview" width="100%">
   </a>
