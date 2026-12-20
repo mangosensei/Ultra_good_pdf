@@ -8,11 +8,11 @@ from playwright.sync_api import sync_playwright
 from pypdf import PdfReader, PdfWriter
 
 
-ROOT = Path(__file__).resolve().parent
-CONTENT = ROOT / "content.md"
+ROOT = Path(__file__).resolve().parents[1]
+CONTENT = ROOT / "docs" / "content.md"
 FIRST_THREE = ROOT / "ppt_first_3_pages.pdf"
 STATES = ROOT / ".deck_states"
-OUTPUT = ROOT / "ppt_completed.pdf"
+OUTPUT = ROOT / "output" / "ppt_completed.pdf"
 
 LEADS = {
     4: "Players, professionals and venue owners relied on disconnected tools.",
@@ -290,7 +290,7 @@ def image_grid(page: int) -> str:
     return '<div class="image-grid count-%d">%s</div>' % (
         len(images),
         "".join(
-            '<figure><img src="deck_assets/%s" alt="%s"><figcaption>%s</figcaption></figure>'
+            '<figure><img src="assets/deck_assets/%s" alt="%s"><figcaption>%s</figcaption></figure>'
             % (html.escape(filename), html.escape(label), html.escape(label))
             for filename, label in images
         ),
@@ -415,6 +415,7 @@ def combine(output: Path, rest_pdfs: list[Path]) -> None:
 
 def main() -> None:
     STATES.mkdir(exist_ok=True)
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     slides = parse_slides()
     if len(PdfReader(str(FIRST_THREE)).pages) != 3:
         raise RuntimeError("ppt_first_3_pages.pdf must contain exactly three pages")

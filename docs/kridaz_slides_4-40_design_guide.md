@@ -77,7 +77,7 @@ Four dark slides across 37 is above the skill's "1-2 per deck" suggestion, but t
 
 ## 1. Component library (build once, reuse everywhere)
 
-Build and maintain these reusable entries in `components.html` before slide 4. Every slide then remixes them; append new IDs instead of replacing existing components.
+Build and maintain these reusable entries in `slides/components.html` before slide 4. Every slide then remixes them; append new IDs instead of replacing existing components.
 
 | ID | Component | Used on |
 |----|-----------|---------|
