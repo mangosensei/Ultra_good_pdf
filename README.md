@@ -67,10 +67,10 @@ Click any preview to open the mobile presentation.
     <img src="output/ppt_completed_images/slide-19.jpg" alt="Slide 19 preview" width="100%">
   </a>
   <a href="output/ppt_completed_mobile.pdf">
-    <img src="output/ppt_completed_images/slide-20.jpg" alt="Slide 20 preview" width="100%">
+    <img src="output/ppt_completed_mobile.pdf#page=20" alt="PDF page 20" width="100%">
   </a>
   <a href="output/ppt_completed_mobile.pdf">
-    <img src="output/ppt_completed_images/slide-21.jpg" alt="Slide 21 preview" width="100%">
+    <img src="output/ppt_completed_mobile.pdf#page=21" alt="PDF page 21" width="100%">
   </a>
   <a href="output/ppt_completed_mobile.pdf">
     <img src="output/ppt_completed_images/slide-22.jpg" alt="Slide 22 preview" width="100%">
